@@ -41,14 +41,14 @@ Automate Stage:
 -Load Test
 -Confirmation Package
 
-Acceptence Stage
+Acceptance Stage
 -Install
 -Smoke Test
--Manual Test
+-Manual Test (Testeo manual de aplicación)
 - Usability Test
 -Confirm package
 
-Release Stage
+Release Stage(Automatización para despliegue)
 -Install
 -Smoke Test
 -Blue/Green
