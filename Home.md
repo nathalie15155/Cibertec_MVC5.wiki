@@ -30,6 +30,7 @@ ValidateAntiForgeryToken
 Commit Stage:
 Pull git pull
 msbuild
+NUnit - Selenium -Phantamps
 Nugget
 
 Automate Stage:
