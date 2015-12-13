@@ -29,13 +29,15 @@ ValidateAntiForgeryToken
 
 Commit Stage:
 Pull git pull
+msbuild
+Nugget
 
 Automate Stage:
 -Install
 --Smoke test (Validar ambiente)
--Integration test (
--Funtional Test
--Acceptance test
+-Integration test (Validar que todos los módulos no estén caídos)
+-Funtional Test ((regresión)Prueba Funcional de todo lo que se ha hecho en un periodo largo, esto no se ejecuta siempre  ya que es muy largo, se podría ejecutar en la noche)
+-Acceptance test (Se prueba siempre lo que se esta cambiando)
 -Load Test
 -Confirmation Package
 
@@ -50,4 +52,6 @@ Release Stage
 -Install
 -Smoke Test
 -Blue/Green
--
+- Release
+-A/B Testing
+-Monitoring
