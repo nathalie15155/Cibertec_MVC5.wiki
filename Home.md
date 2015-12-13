@@ -52,6 +52,6 @@ Release Stage(Automatización para despliegue)
 -Install
 -Smoke Test
 -Blue/Green
-- Release
+-Canary Release
 -A/B Testing
 -Monitoring
