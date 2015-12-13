@@ -25,3 +25,29 @@ XSS
 <%:HTMEncode
 URLEncode
 ValidateAntiForgeryToken
+
+
+Commit Stage:
+Pull git pull
+
+Automate Stage:
+-Install
+--Smoke test (Validar ambiente)
+-Integration test (
+-Funtional Test
+-Acceptance test
+-Load Test
+-Confirmation Package
+
+Acceptence Stage
+-Install
+-Smoke Test
+-Manual Test
+- Usability Test
+-Confirm package
+
+Release Stage
+-Install
+-Smoke Test
+-Blue/Green
+-
